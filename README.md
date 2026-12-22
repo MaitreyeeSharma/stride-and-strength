@@ -1,5 +1,26 @@
 # Stride & Strength
 
+## Problem
+
+Combining running and strength work makes it easy to lose track of missed sessions and changes in weekly volume. A session timer alone cannot show those trends.
+
+```mermaid
+flowchart LR
+    N0["Workout plan"] --> N1["Browser player"] --> N2["Local history"]
+```
+
+## Weekly training review
+
+Enter one record per week with planned and completed sessions and actual minutes. Changes compare consecutive weeks only. This independent review does not read your saved workouts.
+
+![Weekly training review running locally with fictional input](review/preview.png)
+
+Download the repository and open [review/index.html](review/index.html) locally. Expand **Edit input records**, change the example JSON and select **Apply changes**. Filter the table to export just the visible rows. This standalone tool processes up to 500 records in memory and has no live connection to the main application.
+
+Run `node review/analysis.test.cjs` from the repository root to check the calculations and input validation with Node.js 22.
+
+## Project overview
+
 **A mobile-first hybrid training companion for strength, plyometrics, isometrics and running.**
 
 Stride & Strength turns a structured eight-week athletic training programme into a guided, interactive workout player. It is built with vanilla HTML, CSS and JavaScript — no framework, API key, account or build process required.
