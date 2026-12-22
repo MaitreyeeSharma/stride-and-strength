@@ -4,6 +4,12 @@
 
 Stride & Strength turns a structured eight-week athletic training programme into a guided, interactive workout player. It is built with vanilla HTML, CSS and JavaScript — no framework, API key, account or build process required.
 
+## Live demo
+
+**[Launch Stride & Strength](https://stride-strength-training.gratefulweaver16.chatgpt.site)**
+
+The app is publicly hosted over HTTPS and can be opened directly on desktop or mobile — no installation or local server required.
+
 ## Features
 
 - Five guided training sessions per week, with two designated recovery days.
@@ -64,21 +70,18 @@ stride-and-strength/
 └── README.md    # Project documentation and setup
 ```
 
-## Local setup
+## Getting started
 
-### Prerequisites
+1. Open the [live application](https://stride-strength-training.gratefulweaver16.chatgpt.site).
+2. Select a training week and choose a workout.
+3. Start the session and follow the on-screen and spoken cues.
 
-- A modern browser (Safari, Chrome, Firefox or Edge).
-- Git to clone the repository.
-- Python 3 (optional, for serving the static files locally).
+To inspect or modify the source, clone this repository:
 
 ```bash
 git clone https://github.com/MaitreyeeSharma/stride-and-strength.git
 cd stride-and-strength
-python3 -m http.server 8000
 ```
-
-Open [http://localhost:8000](http://localhost:8000) in your browser. Alternatively, open `index.html` directly; browser features may behave differently on file URLs. HTTPS hosting is recommended, especially for mobile wake-lock support.
 
 ## How the application works
 
@@ -93,16 +96,9 @@ Open [http://localhost:8000](http://localhost:8000) in your browser. Alternative
 
 Workout data is predefined in the client. No database or backend service is required. The selected week, voice preference and session history use browser-local storage; data is not synced across devices or sent to a server by the application.
 
-## Deploy with GitHub Pages (optional)
+## Deployment
 
-This project has no build step and can be served directly from the repository root:
-
-1. Open **Settings → Pages** in this repository.
-2. Choose **Deploy from a branch**.
-3. Select the `main` branch and `/ (root)`.
-4. Save and wait for GitHub to publish the page.
-
-After GitHub Pages is enabled, open the URL shown in the repository's Pages settings. This GitHub repository is separate from the existing private hosted app.
+The production application is publicly hosted using ChatGPT Sites: [Live website](https://stride-strength-training.gratefulweaver16.chatgpt.site). The source is maintained in this GitHub repository. The site consists of static HTML, CSS and JavaScript and requires no build step.
 
 ## iPhone usage and limitations
 
